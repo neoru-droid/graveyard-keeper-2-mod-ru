@@ -23,13 +23,14 @@ Native code mod (`modinfo.json` + `0Harmony.dll`) for **Graveyard Keeper 2** (`v
 
 ## Install / Установка
 
-### Windows
+### Windows (Steam / GOG / Epic)
 1. Close `Graveyard Keeper 2`.
-2. Extract `GraveyardKeeper2-Folio-Nexus-v1.0.zip` and copy the `GraveyardKeeper2Folio` folder into:
+2. Press `Win+R`, open `%USERPROFILE%\AppData\LocalLow\Lazy Bear Games\Graveyard Keeper 2`, and create `Mods\Code` inside if it does not exist yet (the game does not create `Mods\Code` automatically).
+3. Extract `GraveyardKeeper2-Folio-Nexus-v1.0.zip` and copy the `GraveyardKeeper2Folio` folder into:
    ```text
    %USERPROFILE%\AppData\LocalLow\Lazy Bear Games\Graveyard Keeper 2\Mods\Code\
    ```
-3. Launch the game and press `F1` or `F2` (`L3 + R3` on gamepad). Press `ESC` to close, `Alt+0` to reset all active modes.
+4. Launch the game and press `F1` or `F2` (`L3 + R3` on gamepad). Press `ESC` to close, `Alt+0` to reset all active modes.
 
 ### Steam Deck / Linux
 1. Copy `GraveyardKeeper2Folio` into:
