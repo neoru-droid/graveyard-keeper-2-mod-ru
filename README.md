@@ -1,5 +1,5 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#ru)
+[Русский ↓](#user-content-ru)
 
 # Graveyard Keeper 2 - Keeper's Folio v1.0
 
@@ -63,7 +63,7 @@ Author: **neoru-droid**
 
 ---
 
-<a id="ru"></a>
+<a id="user-content-ru"></a>
 
 # Graveyard Keeper 2 - Фолиант Хранителя v1.0
 
