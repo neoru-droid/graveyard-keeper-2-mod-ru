@@ -1,9 +1,13 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#user-content-ru)
+[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/graveyard-keeper-2/)
 
 # Graveyard Keeper 2 - Keeper's Folio v1.0
 
 In-game companion overlay (`modinfo.json` + `0Harmony.dll`) built for the official mod loader in **Graveyard Keeper 2** (`v1.012.9+`, Steam / GOG / Epic). Works on Windows, Steam Deck, and Linux with no launch options needed, instant English and Russian switching inside the overlay, `80% / 100% / 125%` scale, gamepad `L3 + R3`, and `Alt+0` full reset. All builds and updates are open to everyone; support on [Boosty](https://boosty.to/cd_tixo) is completely voluntary.
+
+**[Video demo, screenshots & download on the Showcase](https://neoru-droid.github.io/en/games/graveyard-keeper-2/)**
+
+Mirror: [GitHub Releases](https://github.com/neoru-droid/graveyard-keeper-2-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/f7be0eaf-ac69-4626-95be-290de67a2ec6)
 
 ![Keeper's Folio v1.0 - Comfort tab and 6-day Calendar Mini-HUD](docs/screenshots/mod_01_comfort_ru.png)
 
@@ -55,7 +59,6 @@ Delete the `GraveyardKeeper2Folio` folder from `Mods\Code\`. Original game files
 
 - [GitHub Releases](https://github.com/neoru-droid/graveyard-keeper-2-mod-ru/releases/latest)
 - [Game page with demo video and screenshots](https://neoru-droid.github.io/en/games/graveyard-keeper-2/)
-- [Telegram @neoru_droid (updates and patch fixes)](https://t.me/neoru_droid)
 - [Boosty (optional voluntary support)](https://boosty.to/cd_tixo)
 
 Author: **neoru-droid**
@@ -68,6 +71,10 @@ Author: **neoru-droid**
 # Graveyard Keeper 2 - Фолиант Хранителя v1.0
 
 Сделал Фолиант Хранителя (`modinfo.json` + `0Harmony.dll`) для встроенного загрузчика модов **Graveyard Keeper 2** (`v1.012.9+`, Steam / GOG / Epic). Работает на Windows, Steam Deck и Linux без параметров запуска, с переключением русского и английского языка в окне, масштабом `80% / 100% / 125%`, поддержкой геймпада (`L3 + R3`) и полным сбросом по `Alt+0`. Все сборки и обновления открыты сразу для всех, поддержка на [Boosty](https://boosty.to/cd_tixo) полностью добровольная.
+
+**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/graveyard-keeper-2/)**
+
+Зеркало: [GitHub Releases](https://github.com/neoru-droid/graveyard-keeper-2-mod-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/f7be0eaf-ac69-4626-95be-290de67a2ec6) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
 ![Фолиант Хранителя v1.0 - вкладка Комфорт и календарь недели](docs/screenshots/mod_01_comfort_ru.png)
 
