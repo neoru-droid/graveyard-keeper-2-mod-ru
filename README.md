@@ -1,7 +1,7 @@
 <!-- NEORU_EN_START -->
 [Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.com/en/games/graveyard-keeper-2/)
 
-# Graveyard Keeper 2 - Keeper's Folio v1.0
+# Graveyard Keeper 2 - Keeper's Folio v1.1
 
 In-game companion overlay (`modinfo.json` + `0Harmony.dll`) built for the official mod loader in **Graveyard Keeper 2** (`v1.012.9+`, Steam / GOG / Epic). Works on Windows, Steam Deck, and Linux with no launch options needed, instant English and Russian switching inside the overlay, `80% / 100% / 125%` scale, gamepad `L3 + R3`, and `Alt+0` full reset. All builds and updates are open to everyone; support on [Boosty](https://boosty.to/cd_tixo) is completely voluntary.
 
@@ -9,7 +9,7 @@ In-game companion overlay (`modinfo.json` + `0Harmony.dll`) built for the offici
 
 Mirror: [GitHub Releases](https://github.com/neoru-droid/graveyard-keeper-2-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/f7be0eaf-ac69-4626-95be-290de67a2ec6)
 
-![Keeper's Folio v1.0 - Comfort tab and 6-day Calendar Mini-HUD](docs/screenshots/mod_01_comfort_ru.png)
+![Keeper's Folio v1.1 - Comfort tab and 6-day Calendar Mini-HUD](docs/screenshots/mod_01_comfort_ru.png)
 
 ## Features
 
@@ -37,7 +37,7 @@ Mirror: [GitHub Releases](https://github.com/neoru-droid/graveyard-keeper-2-mod-
    ```text
    %USERPROFILE%\AppData\LocalLow\Lazy Bear Games\Graveyard Keeper 2\Mods\Code\
    ```
-4. Launch the game and press `F1` or `F2` (`L3 + R3` on gamepad). Press `ESC` to close, `Alt+0` to reset all active modes.
+4. Launch the game and press `F1` or `F2` (`L3 + R3` on gamepad, `LB / RB` to switch tabs). Use `Alt+1..6` for quick toggles, `ESC` to close without opening game pause, and `Alt+0` to reset all active modes.
 
 ### Steam Deck / Linux
 1. Open the game's prefix folder and create `Mods/Code` if it does not exist yet, then copy `GraveyardKeeper2Folio` into:
@@ -53,7 +53,7 @@ Delete the `GraveyardKeeper2Folio` folder from `Mods\Code\`. Original game files
 
 | File | Result | SHA-256 | Report |
 | :--- | :---: | :--- | :--- |
-| Keeper's Folio v1.0 | 0 / 67 | `165d894686b3058ba8edc0f927ab77c054080504a2dc996b238d2c7047524728` | [Open](https://www.virustotal.com/gui/file/165d894686b3058ba8edc0f927ab77c054080504a2dc996b238d2c7047524728) |
+| `GraveyardKeeper2-Folio-Nexus-v1.1.zip` | 0 / 67 | `1addc232fede1ca3cbd787735653ba5ef1926ef18d40af7dc7a40fe1bb005cbf` | [Open](https://www.virustotal.com/gui/file/1addc232fede1ca3cbd787735653ba5ef1926ef18d40af7dc7a40fe1bb005cbf) |
 
 ## Links
 
@@ -68,7 +68,7 @@ Author: **neoru-droid**
 
 <a id="user-content-ru"></a>
 
-# Graveyard Keeper 2 - Фолиант Хранителя v1.0
+# Graveyard Keeper 2 - Фолиант Хранителя v1.1
 
 Сделал Фолиант Хранителя (`modinfo.json` + `0Harmony.dll`) для встроенного загрузчика модов **Graveyard Keeper 2** (`v1.012.9+`, Steam / GOG / Epic). Работает на Windows, Steam Deck и Linux без параметров запуска, с переключением русского и английского языка в окне, масштабом `80% / 100% / 125%`, поддержкой геймпада (`L3 + R3`) и полным сбросом по `Alt+0`. Все сборки и обновления открыты сразу для всех, поддержка на [Boosty](https://boosty.to/cd_tixo) полностью добровольная.
 
@@ -76,7 +76,7 @@ Author: **neoru-droid**
 
 Зеркало: [GitHub Releases](https://github.com/neoru-droid/graveyard-keeper-2-mod-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/f7be0eaf-ac69-4626-95be-290de67a2ec6) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
-![Фолиант Хранителя v1.0 - вкладка Комфорт и календарь недели](docs/screenshots/mod_01_comfort_ru.png)
+![Фолиант Хранителя v1.1 - вкладка Комфорт и календарь недели](docs/screenshots/mod_01_comfort_ru.png)
 
 ## Что внутри
 
@@ -104,7 +104,7 @@ Author: **neoru-droid**
    ```text
    %USERPROFILE%\AppData\LocalLow\Lazy Bear Games\Graveyard Keeper 2\Mods\Code\
    ```
-4. Запусти игру и нажми `F1` или `F2` (`L3 + R3` на геймпаде). `ESC` закрывает окно, `Alt+0` отключает все активные режимы.
+4. Запусти игру и нажми `F1` или `F2` (`L3 + R3` на геймпаде, `LB / RB` переключают вкладки). `Alt+1..6` быстро включают основные режимы, `ESC` закрывает окно без паузы игры, `Alt+0` сбрасывает всё к исходным значениям.
 
 ### Steam Deck / Linux
 1. Создай папку `Mods/Code`, если её ещё нет, и скопируй `GraveyardKeeper2Folio` в:
